@@ -1,0 +1,10 @@
+# Preserve archived bytes, including original line endings, on Windows.
+src/** -text
+results/** -text
+*.zip binary
+*.png binary
+*.md text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.yml text eol=lf
+LICENSE text eol=lf

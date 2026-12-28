@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and record the commit, lattice, seed and run parameters."
+title: "DLA: Diffusion-limited aggregation on square and triangular lattices"
+type: software
+authors:
+  - name: "QCSophia"
+    website: "https://github.com/QCSophia"
+repository-code: "https://github.com/QCSophia/DLA"
+license: MIT
+keywords:
+  - diffusion-limited aggregation
+  - lattice models
+  - computational physics
+  - OpenMP

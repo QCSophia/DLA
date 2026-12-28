@@ -1,0 +1,16 @@
+/build/
+/runs/
+*.exe
+*.o
+*.obj
+points.csv
+points.part
+coords.bin
+manifest.json
+manifest.json.tmp
+__pycache__/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
